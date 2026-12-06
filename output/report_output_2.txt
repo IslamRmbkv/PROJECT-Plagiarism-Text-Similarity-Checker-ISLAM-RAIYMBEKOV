@@ -1,0 +1,25 @@
+=== PLAGIARISM & SIMILARITY REPORT ===
+Document A: test2_doc_a.txt (10 words)
+Document B: test2_doc_b.txt (10 words)
+
+--- SIMILARITY METRICS ---
+Unique Word Similarity (Jaccard):   100.00% (10 / 10 unique words)
+3-Gram Phrase Similarity (Jaccard): 100.00% (8 / 8 phrases)
+Overall Risk Verdict:               HIGH SIMILARITY
+
+--- MATCHED PHRASES (3-GRAMS) ---
+1. "java programming language"
+2. "programming language is"
+3. "language is widely"
+4. "is widely used"
+5. "widely used for"
+6. "used for enterprise"
+7. "for enterprise software"
+8. "enterprise software development"
+
+--- SHARED KEYWORDS (TOP FREQUENCY) ---
+- development (A: 1, B: 1)
+- java (A: 1, B: 1)
+- software (A: 1, B: 1)
+- enterprise (A: 1, B: 1)
+- widely (A: 1, B: 1)

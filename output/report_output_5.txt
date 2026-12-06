@@ -1,0 +1,19 @@
+=== PLAGIARISM & SIMILARITY REPORT ===
+Document A: test5_doc_a.txt (9 words)
+Document B: test5_doc_b.txt (11 words)
+
+--- SIMILARITY METRICS ---
+Unique Word Similarity (Jaccard):   63.64% (7 / 11 unique words)
+3-Gram Phrase Similarity (Jaccard): 14.29% (2 / 14 phrases)
+Overall Risk Verdict:               LOW SIMILARITY
+
+--- MATCHED PHRASES (3-GRAMS) ---
+1. "mr zhenishbek is"
+2. "at the college"
+
+--- SHARED KEYWORDS (TOP FREQUENCY) ---
+- the (A: 2, B: 2)
+- college (A: 1, B: 1)
+- zhenishbek (A: 1, B: 1)
+- at (A: 1, B: 1)
+- mr (A: 1, B: 1)
