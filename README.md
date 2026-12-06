@@ -21,7 +21,7 @@ Click [here](https://canva.link/blbzle3qdgfdmw8) to open my presentation.
 
 ### Video Link
 
-Click [here](https://drive.google.com/file/d/19XcRts449DSD7_TlRMKViWw9uDZGFo-4/view?usp=drive_link) to watch my 20-minute walkthrough video.
+Click [here](https://drive.google.com/file/d/19XcRts449DSD7_TlRMKViWw9uDZGFo-4/view?usp=drive_link) to watch my video.
 
 ---
 
